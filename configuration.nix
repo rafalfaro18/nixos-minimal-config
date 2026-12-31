@@ -79,6 +79,9 @@
     wget
     fastfetch
     stow
+    xclip
+    wl-clipboard
+    tmux
   ];
 
   fonts.packages = with pkgs; [
@@ -92,9 +95,6 @@
   #   enable = true;
   #   enableSSHSupport = true;
   # };
-
-  # Tmux
-  programs.tmux.enable = true;
 
   # List services that you want to enable:
 
@@ -161,4 +161,3 @@
   system.stateVersion = "26.11"; # Did you read the comment?
 
 }
-
